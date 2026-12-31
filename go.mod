@@ -1,6 +1,6 @@
 module github.com/dmarro89/dare-db
 
-go 1.23.4
+go 1.25.0
 
 require (
 	github.com/dmarro89/go-redis-hashtable v0.0.7
@@ -32,5 +32,5 @@ require (
 	github.com/stretchr/objx v0.5.3 // indirect
 	github.com/subosito/gotenv v1.6.0 // indirect
 	golang.org/x/sys v0.29.0 // indirect
-	golang.org/x/text v0.28.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
